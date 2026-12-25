@@ -1,0 +1,121 @@
+
+> paper-duel@1.0.0 test
+> npm run build && node tests/rules.mjs && node tests/browser.mjs
+
+
+> paper-duel@1.0.0 build
+> tsc && node build.mjs
+
+Node v22.22.3 seed 15088
+{"id":"T1","stage":1,"frame":0,"action":"reduce([-4,2,-4],6)","expected":0,"actual":0}
+{"id":"T1","stage":1,"frame":38,"action":"J + 20 idle + K×17","expected":2,"actual":2}
+{"id":"T1","stage":1,"frame":40,"action":"J / guard18 / J","expected":[6,2,4,0],"actual":[6,2,4,0]}
+{"id":"T2","stage":1,"frame":61,"action":"J without stamina","expected":["idle",0,42],"actual":["idle",0,42]}
+{"id":"T2","stage":1,"frame":241,"action":"K×180 cap","expected":12,"actual":12}
+{"id":"T2","stage":1,"frame":242,"action":"A+D+unknown","expected":[348,12,"idle"],"actual":[348,12,"idle"]}
+{"id":"T3","stage":1,"frame":6,"action":"startup 1..6","expected":[72,6],"actual":[72,6]}
+{"id":"T3","stage":1,"frame":7,"action":"active 7","expected":[60,100,13],"actual":[60,100,13]}
+{"id":"T3","stage":1,"frame":21,"action":"one contact per swing","expected":60,"actual":60}
+{"id":"T4","stage":1,"frame":0,"action":"gap=184 height=0","expected":true,"actual":true}
+{"id":"T4","stage":1,"frame":0,"action":"gap=184.1 height=0","expected":false,"actual":false}
+{"id":"T4","stage":1,"frame":0,"action":"gap=115 height=135","expected":true,"actual":true}
+{"id":"T4","stage":1,"frame":0,"action":"gap=115 height=136","expected":false,"actual":false}
+{"id":"T4","stage":1,"frame":0,"action":"gap=-35 height=0","expected":false,"actual":false}
+{"id":"T5","stage":1,"frame":30,"action":"strike telegraph","expected":100,"actual":100}
+{"id":"T5","stage":1,"frame":37,"action":"strike open","expected":86,"actual":86}
+{"id":"T5","stage":1,"frame":30,"action":"strike telegraph","expected":100,"actual":100}
+{"id":"T5","stage":1,"frame":37,"action":"strike guarded","expected":98,"actual":98}
+{"id":"T5","stage":1,"frame":42,"action":"heavy telegraph","expected":100,"actual":100}
+{"id":"T5","stage":1,"frame":49,"action":"heavy open","expected":76,"actual":76}
+{"id":"T5","stage":1,"frame":42,"action":"heavy telegraph","expected":100,"actual":100}
+{"id":"T5","stage":1,"frame":49,"action":"heavy guarded","expected":94,"actual":94}
+{"id":"T6","stage":1,"frame":1,"action":"L vs active at wall","expected":[100,13,90],"actual":[100,13,90]}
+{"id":"T6","stage":1,"frame":13,"action":"L tick 13","expected":[1,100],"actual":[1,100]}
+{"id":"T6","stage":1,"frame":14,"action":"L tick 14 -> hurt","expected":[13,86,"hurt"],"actual":[13,86,"hurt"]}
+{"id":"T6","stage":1,"frame":27,"action":"hurt immunity expires","expected":72,"actual":72}
+{"id":"T7","stage":1,"frame":21,"action":"D×20 W","expected":[396,16],"actual":[396,16]}
+{"id":"T7","stage":1,"frame":61,"action":"land","expected":0,"actual":0}
+{"id":"T7","stage":1,"frame":61,"action":"P / J×120 frozen","expected":true,"actual":true}
+{"id":"T7","stage":1,"frame":62,"action":"P resume","expected":["play",62],"actual":["play",62]}
+{"id":"T8","stage":1,"frame":894,"action":"idle KO","expected":["loss",0,894],"actual":["loss",0,894]}
+{"id":"T8","stage":1,"frame":3600,"action":"K timeout","expected":["loss",26,3600],"actual":["loss",26,3600]}
+{"id":"T9","stage":1,"frame":91,"action":"combo at +84","expected":1,"actual":1}
+{"id":"T9","stage":1,"frame":92,"action":"combo at +85","expected":0,"actual":0}
+{"id":"T10","stage":1,"frame":198,"action":"K+J @198","expected":["cut",1],"actual":["cut",1]}
+{"id":"T10","stage":1,"frame":222,"action":"K+J @222","expected":["cut",1],"actual":["cut",1]}
+{"id":"T10","stage":1,"frame":246,"action":"K+J @246","expected":["cut",1],"actual":["cut",1]}
+{"id":"T10","stage":1,"frame":324,"action":"K+J @324","expected":["cut",1],"actual":["cut",1]}
+{"id":"T10","stage":1,"frame":366,"action":"K+J @366","expected":["cut",1],"actual":["cut",1]}
+{"id":"T10","stage":1,"frame":432,"action":"K+J @432","expected":["cut",1],"actual":["cut",1]}
+{"id":"T10","stage":1,"frame":438,"action":"fixed route","expected":["clear",438,2600,100,6,0],"actual":["clear",438,2600,100,6,0]}
+{"id":"T10","stage":2,"frame":144,"action":"K+J @144","expected":["cut",1],"actual":["cut",1]}
+{"id":"T10","stage":2,"frame":198,"action":"K+J @198","expected":["cut",1],"actual":["cut",1]}
+{"id":"T10","stage":2,"frame":222,"action":"K+J @222","expected":["cut",1],"actual":["cut",1]}
+{"id":"T10","stage":2,"frame":294,"action":"K+J @294","expected":["cut",1],"actual":["cut",1]}
+{"id":"T10","stage":2,"frame":342,"action":"K+J @342","expected":["cut",1],"actual":["cut",1]}
+{"id":"T10","stage":2,"frame":420,"action":"K+J @420","expected":["cut",1],"actual":["cut",1]}
+{"id":"T10","stage":2,"frame":462,"action":"K+J @462","expected":["cut",1],"actual":["cut",1]}
+{"id":"T10","stage":2,"frame":522,"action":"K+J @522","expected":["cut",1],"actual":["cut",1]}
+{"id":"T10","stage":2,"frame":600,"action":"K+J @600","expected":["cut",1],"actual":["cut",1]}
+{"id":"T10","stage":2,"frame":642,"action":"K+J @642","expected":["cut",1],"actual":["cut",1]}
+{"id":"T10","stage":2,"frame":648,"action":"fixed route","expected":["win",648,8450,70,10,0],"actual":["win",648,8450,70,10,0]}
+{"id":"T10","stage":1,"frame":198,"action":"K+J @198","expected":["cut",1],"actual":["cut",1]}
+{"id":"T10","stage":1,"frame":222,"action":"K+J @222","expected":["cut",1],"actual":["cut",1]}
+{"id":"T10","stage":1,"frame":246,"action":"K+J @246","expected":["cut",1],"actual":["cut",1]}
+{"id":"T10","stage":1,"frame":324,"action":"K+J @324","expected":["cut",1],"actual":["cut",1]}
+{"id":"T10","stage":1,"frame":366,"action":"K+J @366","expected":["cut",1],"actual":["cut",1]}
+{"id":"T10","stage":1,"frame":432,"action":"K+J @432","expected":["cut",1],"actual":["cut",1]}
+{"id":"T10","stage":1,"frame":438,"action":"fixed route","expected":["clear",438,2600,100,6,0],"actual":["clear",438,2600,100,6,0]}
+{"id":"T10","stage":2,"frame":144,"action":"K+J @144","expected":["cut",1],"actual":["cut",1]}
+{"id":"T10","stage":2,"frame":198,"action":"K+J @198","expected":["cut",1],"actual":["cut",1]}
+{"id":"T10","stage":2,"frame":222,"action":"K+J @222","expected":["cut",1],"actual":["cut",1]}
+{"id":"T10","stage":2,"frame":294,"action":"K+J @294","expected":["cut",1],"actual":["cut",1]}
+{"id":"T10","stage":2,"frame":342,"action":"K+J @342","expected":["cut",1],"actual":["cut",1]}
+{"id":"T10","stage":2,"frame":420,"action":"K+J @420","expected":["cut",1],"actual":["cut",1]}
+{"id":"T10","stage":2,"frame":462,"action":"K+J @462","expected":["cut",1],"actual":["cut",1]}
+{"id":"T10","stage":2,"frame":522,"action":"K+J @522","expected":["cut",1],"actual":["cut",1]}
+{"id":"T10","stage":2,"frame":600,"action":"K+J @600","expected":["cut",1],"actual":["cut",1]}
+{"id":"T10","stage":2,"frame":642,"action":"K+J @642","expected":["cut",1],"actual":["cut",1]}
+{"id":"T10","stage":2,"frame":648,"action":"fixed route","expected":["win",648,8450,70,10,0],"actual":["win",648,8450,70,10,0]}
+{"id":"T11","stage":2,"frame":648,"action":"same seed, same terminal summary","expected":["win",648,8450,70,10,0,2387671192,8,0,458.0499999999986,581.0499999999986],"actual":["win",648,8450,70,10,0,2387671192,8,0,458.0499999999986,581.0499999999986]}
+{"id":"T12","stage":1,"frame":0,"action":"R equals fresh state incl. RNG, FX, timers","expected":true,"actual":true}
+PASS T01-T12
+Chromium 160.0.8195.19
+{"id":"B1","stage":1,"frame":7,"action":"realtime Enter D P","expected":true,"actual":true}
+{"id":"B2","stage":1,"frame":0,"action":"boot","expected":"title","actual":"title"}
+{"id":"B2","stage":1,"frame":0,"action":"Enter","expected":["play",0,6],"actual":["play",0,6]}
+{"id":"B2","stage":1,"frame":10,"action":"A ×10","expected":246,"actual":246}
+{"id":"B2","stage":1,"frame":11,"action":"W","expected":16,"actual":16}
+{"id":"B2","stage":1,"frame":52,"action":"L","expected":[13,"dodge"],"actual":[13,"dodge"]}
+{"id":"B3","stage":1,"frame":52,"action":"pause J×1 + wait","expected":["pause",52,6],"actual":["pause",52,6]}
+{"id":"B3","stage":1,"frame":52,"action":"resume","expected":"play","actual":"play"}
+{"id":"B4","stage":1,"frame":21,"action":"J","expected":2,"actual":2}
+{"id":"B4","stage":1,"frame":39,"action":"K×18","expected":4,"actual":4}
+{"id":"B4","stage":1,"frame":40,"action":"J","expected":0,"actual":0}
+{"id":"B5","stage":1,"frame":894,"action":"idle KO","expected":["loss",0],"actual":["loss",0]}
+{"id":"B5","stage":1,"frame":0,"action":"Enter restart","expected":["play",0,100,6],"actual":["play",0,100,6]}
+{"id":"B6","stage":1,"frame":239,"action":"K against first strike","expected":[98,"guard"],"actual":[98,"guard"]}
+{"id":"B6","stage":1,"frame":243,"action":"L vs strike","expected":[100,"dodge"],"actual":[100,"dodge"]}
+{"id":"B7","stage":1,"frame":198,"action":"hold K, J @198","expected":["cut",1,198],"actual":["cut",1,198]}
+{"id":"B7","stage":1,"frame":203,"action":"startup","expected":72,"actual":72}
+{"id":"B7","stage":1,"frame":204,"action":"strike","expected":60,"actual":60}
+{"id":"B7","stage":1,"frame":222,"action":"hold K, J @222","expected":["cut",1,222],"actual":["cut",1,222]}
+{"id":"B7","stage":1,"frame":246,"action":"hold K, J @246","expected":["cut",1,246],"actual":["cut",1,246]}
+{"id":"B7","stage":1,"frame":324,"action":"hold K, J @324","expected":["cut",1,324],"actual":["cut",1,324]}
+{"id":"B7","stage":1,"frame":366,"action":"hold K, J @366","expected":["cut",1,366],"actual":["cut",1,366]}
+{"id":"B7","stage":1,"frame":432,"action":"hold K, J @432","expected":["cut",1,432],"actual":["cut",1,432]}
+{"id":"B7","stage":1,"frame":438,"action":"round results","expected":["clear",438,2600,100,6,0],"actual":["clear",438,2600,100,6,0]}
+{"id":"B7","stage":2,"frame":144,"action":"hold K, J @144","expected":["cut",1,144],"actual":["cut",1,144]}
+{"id":"B7","stage":2,"frame":198,"action":"hold K, J @198","expected":["cut",1,198],"actual":["cut",1,198]}
+{"id":"B7","stage":2,"frame":222,"action":"hold K, J @222","expected":["cut",1,222],"actual":["cut",1,222]}
+{"id":"B7","stage":2,"frame":294,"action":"hold K, J @294","expected":["cut",1,294],"actual":["cut",1,294]}
+{"id":"B7","stage":2,"frame":342,"action":"hold K, J @342","expected":["cut",1,342],"actual":["cut",1,342]}
+{"id":"B7","stage":2,"frame":420,"action":"hold K, J @420","expected":["cut",1,420],"actual":["cut",1,420]}
+{"id":"B7","stage":2,"frame":462,"action":"hold K, J @462","expected":["cut",1,462],"actual":["cut",1,462]}
+{"id":"B7","stage":2,"frame":522,"action":"hold K, J @522","expected":["cut",1,522],"actual":["cut",1,522]}
+{"id":"B7","stage":2,"frame":600,"action":"hold K, J @600","expected":["cut",1,600],"actual":["cut",1,600]}
+{"id":"B7","stage":2,"frame":642,"action":"hold K, J @642","expected":["cut",1,642],"actual":["cut",1,642]}
+{"id":"B7","stage":2,"frame":648,"action":"round results","expected":["win",648,8450,70,10,0],"actual":["win",648,8450,70,10,0]}
+{"id":"B8","stage":1,"frame":0,"action":"R after win","expected":[1,0,0,0,6,100,"play"],"actual":[1,0,0,0,6,100,"play"]}
+{"id":"B8","stage":1,"frame":0,"action":"runtime and HTTP errors","expected":[],"actual":[]}
+PASS B1-B8

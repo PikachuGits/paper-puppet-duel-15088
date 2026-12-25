@@ -1,0 +1,5 @@
+
+> paper-duel@1.0.0 workshop
+> node tests/workshop.mjs
+
+S1 { frame: 39, x: 445, stage: 2 } Chromium 160.0.8195.19 D for 500ms, Space, expected stage 2, actual 2 errors []

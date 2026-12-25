@@ -1,0 +1,17 @@
+starter npm ci
+
+added 3 packages in 681ms
+
+> paper-duel-starter@1.0.0 build
+> tsc && node build.mjs
+
+solution npm ci
+
+added 5 packages in 698ms
+
+> paper-duel@1.0.0 build
+> tsc && node build.mjs
+
+starter npm run dev + Chromium 160.0.8195.19 expected 1 actual 1
+solution npm run dev + Chromium 160.0.8195.19 expected title actual title
+PASS

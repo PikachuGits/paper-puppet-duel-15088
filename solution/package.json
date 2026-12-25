@@ -1,0 +1,23 @@
+{
+  "name": "paper-duel",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "22.x"
+  },
+  "scripts": {
+    "dev": "npm run build && node serve.mjs",
+    "build": "tsc && node build.mjs",
+    "test": "npm run build && node tests/rules.mjs && node tests/browser.mjs",
+    "live": "npm run build && node tests/live.mjs",
+    "workshop": "node tests/workshop.mjs"
+  },
+  "dependencies": {
+    "phaser": "3.90.0"
+  },
+  "devDependencies": {
+    "playwright": "1.66.0",
+    "typescript": "5.9.3"
+  }
+}

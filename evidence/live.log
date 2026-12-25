@@ -1,0 +1,31 @@
+
+> paper-duel@1.0.0 live
+> npm run build && node tests/live.mjs
+
+
+> paper-duel@1.0.0 build
+> tsc && node build.mjs
+
+v22.22.3 Chromium 160.0.8195.19 real time
+{"stage":1,"frame":195,"action":"J with K held","hp":100,"energy":12,"foe":"walk","foeHP":72}
+{"stage":1,"frame":218,"action":"J with K held","hp":100,"energy":8,"foe":"hurt","foeHP":60}
+{"stage":1,"frame":240,"action":"J with K held","hp":100,"energy":4,"foe":"hurt","foeHP":48}
+{"stage":1,"frame":308,"action":"J with K held","hp":98,"energy":4,"foe":"strike","foeHP":36}
+{"stage":1,"frame":381,"action":"J with K held","hp":98,"energy":4,"foe":"strike","foeHP":24}
+{"stage":1,"frame":438,"action":"J with K held","hp":98,"energy":4,"foe":"strike","foeHP":12}
+{"id":"L1","stage":1,"frame":445,"action":"clear via realtime keyboard","expected":"clear","actual":"clear"}
+{"stage":1,"frame":445,"score":2590,"hp":98,"peak":6}
+{"stage":2,"frame":138,"action":"J with K held","hp":100,"energy":12,"foe":"walk","foeHP":120}
+{"stage":2,"frame":193,"action":"J with K held","hp":94,"energy":10,"foe":"heavy","foeHP":108}
+{"stage":2,"frame":215,"action":"J with K held","hp":94,"energy":6,"foe":"hurt","foeHP":96}
+{"stage":2,"frame":287,"action":"J with K held","hp":94,"energy":6,"foe":"heavy","foeHP":84}
+{"stage":2,"frame":336,"action":"J with K held","hp":88,"energy":4,"foe":"heavy","foeHP":72}
+{"stage":2,"frame":413,"action":"J with K held","hp":82,"energy":6,"foe":"heavy","foeHP":60}
+{"stage":2,"frame":452,"action":"J with K held","hp":82,"energy":4,"foe":"heavy","foeHP":48}
+{"stage":2,"frame":509,"action":"J with K held","hp":76,"energy":4,"foe":"heavy","foeHP":36}
+{"stage":2,"frame":586,"action":"J with K held","hp":70,"energy":6,"foe":"heavy","foeHP":24}
+{"stage":2,"frame":626,"action":"J with K held","hp":70,"energy":4,"foe":"strike","foeHP":12}
+{"id":"L2","stage":2,"frame":633,"action":"clear via realtime keyboard","expected":"win","actual":"win"}
+{"stage":2,"frame":633,"score":8440,"hp":70,"peak":10}
+{"id":"L3","stage":1,"frame":894,"action":"idle after R","expected":["loss",0],"actual":["loss",0]}
+{"id":"L4","stage":1,"frame":0,"action":"Enter after defeat","expected":[1,100,6,0],"actual":[1,100,6,0]}
